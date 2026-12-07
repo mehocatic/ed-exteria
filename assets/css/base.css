@@ -1016,7 +1016,10 @@ footer {
 .wash-stage {
   container-type:inline-size;
 }
-.wash-stage .clean-base, #surface { object-fit:cover; }
+
+.wash-stage .clean-base, #surface {
+  object-fit:cover;
+}
 .wash-tool {
   --jet:clamp(31px,7.8cqw,110px);
   --rig:clamp(154px,56cqw,835px);
@@ -1034,11 +1037,30 @@ footer {
   left:calc(-.18 * var(--jet)); top:calc(-.34 * var(--jet));
   background:url('../simulation/water-fan.webp') center/100% 100% no-repeat;
 }
-.spraying .water-fan { display:block; animation:mist .12s alternate infinite; }
+
+.spraying .water-fan {
+  display:block;
+  animation:mist .12s alternate infinite;
+}
 @keyframes mist { to { opacity:.83; transform:scaleY(.90); } }
-.wash-bar,.wash-controls { display:flex; align-items:center; gap:.7rem; }
-.wash-bar { justify-content:space-between; margin-top:1rem; gap:1rem; }
-.wash-bar p { font-size:.92rem; line-height:1.5; color:var(--muted); }
+
+.wash-bar,.wash-controls {
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+}
+
+.wash-bar {
+  justify-content:space-between;
+  margin-top:1rem;
+  gap:1rem;
+}
+
+.wash-bar p {
+  font-size:.92rem;
+  line-height:1.5;
+  color:var(--muted);
+}
 .wash-play { background:var(--night); color:#fff; border:1px solid var(--night); }
 .wash-reset { background:transparent; border:1px solid #899890; color:var(--ink); }
 @media(max-width:680px) {
