@@ -23,11 +23,36 @@
 .ed-hero-review:focus-visible {
   outline-color:#e0f67a;
 }
-.guide-stop {display:block;position:relative;min-width:0}
-.guide-stop .sr-only {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.guide-stop[data-hint] {width:min(100%,245px);height:46px;margin-left:auto}
-.hero-photo figcaption .guide-stop {flex:0 1 245px}
-.inquiry .guide-stop {margin-block:-.3rem .3rem}
+
+.guide-stop {
+  display:block;
+  position:relative;
+  min-width:0;
+}
+
+.guide-stop .sr-only {
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  overflow:hidden;
+  clip-path:inset(50%);
+  white-space:nowrap;
+}
+
+.guide-stop[data-hint] {
+  width:min(100%,245px);
+  height:46px;
+  margin-left:auto;
+}
+
+.hero-photo figcaption .guide-stop {
+  flex:0 1 245px;
+}
+
+.inquiry .guide-stop {
+  margin-block:-.3rem .3rem;
+}
 .guide-stop.no-hint {height:1px;width:68px;margin-left:auto;pointer-events:none}
 .review-head,.services-layout,.footer-inner {position:relative}
 .review-head>.no-hint,.services-layout>.no-hint,.footer-inner>.no-hint {position:absolute;right:0;top:-1.2rem}
