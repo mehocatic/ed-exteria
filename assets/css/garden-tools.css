@@ -1,0 +1,9 @@
+.wash-stage[data-surface="hedge"] { aspect-ratio: 1.8; }
+.wash-stage[data-surface="lawn"] .garden-tool {
+  width: clamp(122px, 34cqw, 395px);
+  transform: translate(-24%,-50%);
+}
+.wash-stage[data-surface="hedge"] .garden-tool {
+  width: clamp(115px, 26cqw, 306px);
+  transform: translate(-32%,-50%);
+}
