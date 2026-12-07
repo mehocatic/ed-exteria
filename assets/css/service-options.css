@@ -15,7 +15,10 @@
   font-weight: 590;
   font-size: .96rem;
 }
-.inquiry-choices label:last-child { border-bottom: 0; }
+
+.inquiry-choices label:last-child {
+  border-bottom: 0;
+}
 .inquiry-choices label:has(:checked) {
   background: #e7efdc;
   color: #153e2b;
@@ -40,7 +43,11 @@
   transform: none;
   border-radius: 1px;
 }
-.inquiry-choices .choice-mark::before { width: .61rem; height: 2px; }
+
+.inquiry-choices .choice-mark::before {
+  width: .61rem;
+  height: 2px;
+}
 .inquiry-choices .choice-mark::after { width: 2px; height: .61rem; }
 .inquiry-choices input:checked + .choice-mark { color: #fff; }
 .inquiry-choices input:checked + .choice-mark::after { opacity: 0; }
