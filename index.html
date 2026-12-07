@@ -91,16 +91,26 @@
     <button type="button" data-surface="lawn" aria-pressed="false">Travnjak</button>
     <button type="button" data-surface="hedge" aria-pressed="false">Živica</button>
   </div>
-  <div class="wash-stage"><img class="clean-base" src="assets/simulation/concrete-clean.webp" loading="lazy" alt="Ilustracija očišćenih betonskih ploča"><img id="dirt-source" src="assets/simulation/concrete-dirty.webp" alt="" hidden>
+  <div class="wash-stage">
+<img class="clean-base" src="assets/simulation/concrete-clean.webp" loading="lazy" alt="Ilustracija očišćenih betonskih ploča">
+<img id="dirt-source" src="assets/simulation/concrete-dirty.webp" alt="" hidden>
     <canvas id="surface" width="1080" height="600" aria-label="Interaktivna površina betona. Za automatski prikaz koristi dugme Pokreni pranje."></canvas>
-    <div class="wash-tool" aria-hidden="true"><img class="garden-tool" alt="" hidden><i class="water-fan"></i><img class="lance-photo" src="assets/simulation/pressure-lance.webp" alt=""></div>
+    <div class="wash-tool" aria-hidden="true">
+<img class="garden-tool" alt="" hidden><i class="water-fan"></i>
+<img class="lance-photo" src="assets/simulation/pressure-lance.webp" alt="">
+</div>
   </div>
-  <div class="wash-bar"><div class="wash-controls"><button class="btn wash-play" type="button">Pokreni pranje</button><button class="btn wash-reset" type="button">Vrati naslage</button></div><p class="surface-help">Povuci mlaz preko površine.</p></div>
+  <div class="wash-bar">
+<div class="wash-controls"><button class="btn wash-play" type="button">Pokreni pranje</button><button class="btn wash-reset" type="button">Vrati naslage</button>
+</div>
+<p class="surface-help">Povuci mlaz preko površine.</p>
+</div>
 <button class="real-work video-trigger" type="button" aria-haspopup="dialog" aria-controls="wash-video-dialog">
   <span class="video-trigger-icon" aria-hidden="true">▶</span>
   Pogledaj stvarno pranje staze
 </button>
-<button class="garden-example" type="button" hidden>Pogledaj stvarni rezultat</button></section>
+<button class="garden-example" type="button" hidden>Pogledaj stvarni rezultat</button>
+</section>
 
 <section class="reviews shell" id="recenzije" aria-labelledby="reviews-title">
   <div class="review-head"><span class="guide-stop no-hint" data-guide-stop="reviews" aria-hidden="true"></span>
