@@ -872,11 +872,31 @@ header .phone:focus-visible, .comparison:has(.range:focus-visible) { outline-col
 .tile-title, .row-title {
   letter-spacing: -.035em;
 }
-.tile small { display: block; font-size: .97rem; line-height: 1.52; font-weight: 490; color: var(--muted); }
-.tile { align-self: start; }
-.services { background: #24373c; }
-.services .eyebrow, .service-item p { color: #e6eeee; }
-.gallery h2, .field h2, .services h2, .contact h2 { letter-spacing: -.05em; line-height: 1.04; }
+
+.tile small {
+  display: block;
+  font-size: .97rem;
+  line-height: 1.52;
+  font-weight: 490;
+  color: var(--muted);
+}
+
+.tile {
+  align-self: start;
+}
+
+.services {
+  background: #24373c;
+}
+
+.services .eyebrow, .service-item p {
+  color: #e6eeee;
+}
+
+.gallery h2, .field h2, .services h2, .contact h2 {
+  letter-spacing: -.05em;
+  line-height: 1.04;
+}
 .section-head > p, .field p:not(.eyebrow), .contact-grid > div > p:not(.eyebrow) { line-height: 1.65; }
 .contact { background: #e8ece2; }
 footer { display: block; min-height: 0; }
