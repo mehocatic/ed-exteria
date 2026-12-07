@@ -1,7 +1,28 @@
-.ed-hero-review{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.44rem;margin:.9rem 0 0;font-size:.86rem;color:#eff4e3;text-decoration:none}
-.ed-hero-review strong{color:#e0f67a;letter-spacing:.015em}
-.ed-hero-review:hover{color:#fff;text-decoration:underline;text-underline-offset:.22em}
-.ed-hero-review:focus-visible{outline-color:#e0f67a}
+.ed-hero-review {
+  display:inline-flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:.44rem;
+  margin:.9rem 0 0;
+  font-size:.86rem;
+  color:#eff4e3;
+  text-decoration:none;
+}
+
+.ed-hero-review strong {
+  color:#e0f67a;
+  letter-spacing:.015em;
+}
+
+.ed-hero-review:hover {
+  color:#fff;
+  text-decoration:underline;
+  text-underline-offset:.22em;
+}
+
+.ed-hero-review:focus-visible {
+  outline-color:#e0f67a;
+}
 .guide-stop {display:block;position:relative;min-width:0}
 .guide-stop .sr-only {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .guide-stop[data-hint] {width:min(100%,245px);height:46px;margin-left:auto}
