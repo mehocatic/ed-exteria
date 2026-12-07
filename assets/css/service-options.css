@@ -1,0 +1,46 @@
+.inquiry-choices {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  border-block: 1px solid #c4cfc5;
+}
+.inquiry-choices label {
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 46px;
+  padding: .45rem .55rem .45rem .7rem;
+  border: 0;
+  border-bottom: 1px solid #d4dcd4;
+  border-radius: 0;
+  font-weight: 590;
+  font-size: .96rem;
+}
+.inquiry-choices label:last-child { border-bottom: 0; }
+.inquiry-choices label:has(:checked) {
+  background: #e7efdc;
+  color: #153e2b;
+}
+.inquiry-choices .choice-mark {
+  order: 2;
+  flex: 0 0 1.65rem;
+  width: 1.65rem;
+  height: 1.65rem;
+  margin-left: auto;
+  border: 1px solid #bbcbbd;
+  color: #36564d;
+  background: transparent;
+}
+.inquiry-choices .choice-mark::before,
+.inquiry-choices .choice-mark::after {
+  content: "";
+  grid-area: 1 / 1;
+  background: currentColor;
+  border: 0;
+  opacity: 1;
+  transform: none;
+  border-radius: 1px;
+}
+.inquiry-choices .choice-mark::before { width: .61rem; height: 2px; }
+.inquiry-choices .choice-mark::after { width: 2px; height: .61rem; }
+.inquiry-choices input:checked + .choice-mark { color: #fff; }
+.inquiry-choices input:checked + .choice-mark::after { opacity: 0; }
