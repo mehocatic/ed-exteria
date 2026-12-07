@@ -165,5 +165,20 @@ footer .footer-inner {
 
 footer .footer-inner>span {
   margin:0;
-}footer nav{display:flex;gap:.55rem 1rem;flex-wrap:wrap}footer nav a{color:#e4ebe6;padding:.3rem 0}footer nav a:hover{color:#e0f67a}
+}
+
+footer nav {
+  display:flex;
+  gap:.55rem 1rem;
+  flex-wrap:wrap;
+}
+
+footer nav a {
+  color:#e4ebe6;
+  padding:.3rem 0;
+}
+
+footer nav a:hover {
+  color:#e0f67a;
+}
 @media(max-width:740px){.review-head{align-items:flex-start;flex-direction:column}.review-grid,.contact-grid:has(.inquiry){grid-template-columns:1fr}.review-ratings li{font-size:.85rem}.inquiry{grid-column:1}.footer-inner nav{width:100%;margin-left:0}}
