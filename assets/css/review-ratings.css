@@ -1,0 +1,14 @@
+.review-ratings { flex-wrap: wrap; overflow: visible; }
+@media (max-width: 760px) {
+  .review-ratings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+  .review-ratings li {
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: .25rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding: .55rem .65rem;
+  }
+}
