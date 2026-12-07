@@ -120,4 +120,22 @@
   color:#fff;
   border:0;
   margin-top:.45rem;
-}.inquiry-send:hover{background:#36564d}.inquiry-note{line-height:1.5}#inquiry-error{margin:.5rem 0 0;color:#943c30}.project-inquiry{display:inline-block;margin-top:.8rem}@media(max-width:740px){.reviews,.contact-grid:has(.inquiry){grid-template-columns:1fr}.inquiry{grid-column:auto;grid-row:auto}.rating{width:fit-content}.inquiry-choices{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.4rem),1fr))}}
+}
+
+.inquiry-send:hover {
+  background:#36564d;
+}
+
+.inquiry-note {
+  line-height:1.5;
+}
+
+#inquiry-error {
+  margin:.5rem 0 0;
+  color:#943c30;
+}
+
+.project-inquiry {
+  display:inline-block;
+  margin-top:.8rem;
+}@media(max-width:740px){.reviews,.contact-grid:has(.inquiry){grid-template-columns:1fr}.inquiry{grid-column:auto;grid-row:auto}.rating{width:fit-content}.inquiry-choices{grid-template-columns:repeat(auto-fit,minmax(min(100%,9.4rem),1fr))}}
