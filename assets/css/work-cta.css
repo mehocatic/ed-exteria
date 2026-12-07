@@ -20,7 +20,11 @@
   color: #fff;
   border-color: #253639;
 }
-.wash .work-cta:focus-visible { outline: 3px solid #315344; outline-offset: 3px; }
+
+.wash .work-cta:focus-visible {
+  outline: 3px solid #315344;
+  outline-offset: 3px;
+}
 .work-cta-icon {
   position: relative;
   width: 2rem;

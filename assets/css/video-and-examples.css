@@ -1,7 +1,44 @@
-.wash :is(.video-trigger,.garden-example){display:inline-flex;align-items:center;justify-content:flex-start;gap:.65rem;min-height:42px;margin-top:.95rem;padding:.4rem .78rem .4rem .45rem;background:#e0f67a;border:1px solid #9db53f;color:#18252a;font:inherit;font-weight:700;font-size:.92rem;text-align:left;cursor:pointer}
-.wash :is(.video-trigger,.garden-example):hover{background:#cfe661}
-.video-trigger-icon{display:grid;place-items:center;flex:0 0 1.55rem;height:1.55rem;background:#253639;color:#fff;font-size:.67rem}
-#wash-video-dialog{color:#fff;background:#18252a;border:1px solid #52635d;padding:.75rem;width:min(92vw,29rem);max-height:94dvh;overflow:auto}
+.wash :is(.video-trigger,.garden-example) {
+  display:inline-flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:.65rem;
+  min-height:42px;
+  margin-top:.95rem;
+  padding:.4rem .78rem .4rem .45rem;
+  background:#e0f67a;
+  border:1px solid #9db53f;
+  color:#18252a;
+  font:inherit;
+  font-weight:700;
+  font-size:.92rem;
+  text-align:left;
+  cursor:pointer;
+}
+
+.wash :is(.video-trigger,.garden-example):hover {
+  background:#cfe661;
+}
+
+.video-trigger-icon {
+  display:grid;
+  place-items:center;
+  flex:0 0 1.55rem;
+  height:1.55rem;
+  background:#253639;
+  color:#fff;
+  font-size:.67rem;
+}
+
+#wash-video-dialog {
+  color:#fff;
+  background:#18252a;
+  border:1px solid #52635d;
+  padding:.75rem;
+  width:min(92vw,29rem);
+  max-height:94dvh;
+  overflow:auto;
+}
 #wash-video-dialog::backdrop{background:#0b1316bc}
 .wash-video-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.55rem}
 .wash-video-head h2{font-size:1.2rem;margin:0}
