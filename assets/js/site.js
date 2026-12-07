@@ -1,4 +1,3 @@
-const q = selector => document.querySelector(selector);
 const comparison = q('.comparison');
 const range = q('.range');
 function setSplit(value) {
