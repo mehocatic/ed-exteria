@@ -727,11 +727,31 @@ dialog[open] {
   --lime: #e0f67a;
   --rule: #c6ceca;
 }
-body { background: var(--paper); color: var(--ink); }
-header, .hero-band, footer { background: var(--night); color: #fff; }
-header { border-bottom-color: #48555a; }
-.brand, .brand:visited { color: #fff; gap: .65rem; }
-.brand strong { font-size: clamp(1.35rem,2.4vw,2.1rem); letter-spacing: -.05em; font-weight: 780; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+header, .hero-band, footer {
+  background: var(--night);
+  color: #fff;
+}
+
+header {
+  border-bottom-color: #48555a;
+}
+
+.brand, .brand:visited {
+  color: #fff;
+  gap: .65rem;
+}
+
+.brand strong {
+  font-size: clamp(1.35rem,2.4vw,2.1rem);
+  letter-spacing: -.05em;
+  font-weight: 780;
+}
 .brand strong span { margin-left: .2em; font-weight: 540; }
 header nav a, #mobile-nav a { color: #f6f7f3; }
 header nav a:hover, #mobile-nav a:hover { color: var(--lime); }
