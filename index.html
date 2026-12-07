@@ -116,28 +116,8 @@
 <script src="assets/js/simulator.js"></script>
 <script src="assets/js/site.js"></script>
 <script src="assets/js/inquiry.js"></script>
-<script>
-const galleryFilters = document.querySelector('.gallery-filters');
-galleryFilters.addEventListener('click', event => {
-  const button = event.target.closest('button[data-category]');
-  if (!button) return;
-  const category = button.dataset.category;
-  const grid = document.getElementById('tiles');
-  grid.classList.toggle('is-filtered', category !== 'all');
-  for (const filter of galleryFilters.querySelectorAll('button')) {
-    filter.setAttribute('aria-pressed', String(filter === button));
-  }
-  for (const tile of grid.children) {
-    tile.hidden = category !== 'all' && tile.dataset.category !== category;
-  }
-});
-for (const input of document.querySelectorAll('.inquiry-choices input[type="checkbox"]')) {
-  const mark = document.createElement('i');
-  mark.className = 'choice-mark';
-  mark.setAttribute('aria-hidden', 'true');
-  input.after(mark);
-}
-</script><dialog id="wash-video-dialog" aria-labelledby="wash-video-title">
+<script src="assets/js/gallery-filters.js"></script>
+<dialog id="wash-video-dialog" aria-labelledby="wash-video-title">
   <div class="wash-video-head">
     <h2 id="wash-video-title">Pranje staze</h2>
     <button class="wash-video-close" type="button" aria-label="Zatvori video" autofocus>×</button>
