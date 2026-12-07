@@ -1,0 +1,48 @@
+.wash .work-cta {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  min-height: 4rem;
+  margin-top: 1.6rem;
+  padding: .75rem clamp(.8rem, 2.5vw, 1.25rem);
+  border: 1px solid #9db53f;
+  background: #e0f67a;
+  color: #18252a;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-weight: 760;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.wash .work-cta:hover { background: #253639; color: #fff; border-color: #253639; }
+.wash .work-cta:focus-visible { outline: 3px solid #315344; outline-offset: 3px; }
+.work-cta-icon {
+  position: relative;
+  width: 2rem;
+  height: 1.65rem;
+  flex: 0 0 2rem;
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.work-cta-icon::before {
+  content: "";
+  position: absolute;
+  width: .3rem;
+  height: .3rem;
+  border-radius: 50%;
+  background: currentColor;
+  top: .22rem;
+  right: .28rem;
+}
+.work-cta-icon::after {
+  content: "";
+  position: absolute;
+  left: .24rem;
+  bottom: -.02rem;
+  width: 1.3rem;
+  height: .85rem;
+  background: currentColor;
+  clip-path: polygon(0 100%, 36% 23%, 57% 63%, 77% 38%, 100% 100%);
+}
+@media(prefers-reduced-motion:reduce) { .wash .work-cta { transition: none; } }
