@@ -848,13 +848,30 @@ header nav a:hover, #mobile-nav a:hover {
 .hero-photo figcaption span:first-child {
   color: #fff;
 }
-.comparison, .tile-frame, .service-image img, .field-photo { border-radius: 2px; }
-.tag-before { background: #fff; color: #172227; }
-.tag-after { background: #18252a; color: #fff; }
+
+.comparison, .tile-frame, .service-image img, .field-photo {
+  border-radius: 2px;
+}
+
+.tag-before {
+  background: #fff;
+  color: #172227;
+}
+
+.tag-after {
+  background: #18252a;
+  color: #fff;
+}
 .hero-band :focus-visible, header :focus-visible, footer :focus-visible,
 header .phone:focus-visible, .comparison:has(.range:focus-visible) { outline-color: var(--lime); }
-.gallery:before { display: none; }
-.tile-title, .row-title { letter-spacing: -.035em; }
+
+.gallery:before {
+  display: none;
+}
+
+.tile-title, .row-title {
+  letter-spacing: -.035em;
+}
 .tile small { display: block; font-size: .97rem; line-height: 1.52; font-weight: 490; color: var(--muted); }
 .tile { align-self: start; }
 .services { background: #24373c; }
