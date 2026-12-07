@@ -1,8 +1,38 @@
-#inquiry-preview{width:min(92vw,32rem);max-height:92dvh;overflow:auto;padding:clamp(1rem,4vw,1.75rem);color:#18252a;background:#faf9f5;border:1px solid #b8c9bc;border-radius:.2rem}
-#inquiry-preview::backdrop{background:#101b20cc}
-.inquiry-preview-head,.inquiry-preview-actions{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
-.inquiry-preview-head h2{font-size:clamp(1.5rem,6vw,2.15rem);letter-spacing:-.05em;margin:0}
-.inquiry-preview-head button,.inquiry-edit{cursor:pointer;background:transparent;color:#18252a;border:1px solid #98a79b}
+#inquiry-preview {
+  width:min(92vw,32rem);
+  max-height:92dvh;
+  overflow:auto;
+  padding:clamp(1rem,4vw,1.75rem);
+  color:#18252a;
+  background:#faf9f5;
+  border:1px solid #b8c9bc;
+  border-radius:.2rem;
+}
+
+#inquiry-preview::backdrop {
+  background:#101b20cc;
+}
+
+.inquiry-preview-head,.inquiry-preview-actions {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:.65rem;
+  flex-wrap:wrap;
+}
+
+.inquiry-preview-head h2 {
+  font-size:clamp(1.5rem,6vw,2.15rem);
+  letter-spacing:-.05em;
+  margin:0;
+}
+
+.inquiry-preview-head button,.inquiry-edit {
+  cursor:pointer;
+  background:transparent;
+  color:#18252a;
+  border:1px solid #98a79b;
+}
 .inquiry-preview-head button{width:2.4rem;height:2.4rem;font-size:1.35rem}
 #inquiry-message{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf0e7;border-left:3px solid #63836c;margin:1rem 0;padding:.9rem;line-height:1.55}
 #inquiry-preview>p{color:#405057;margin:0 0 1rem;font-size:.93rem}
