@@ -897,11 +897,32 @@ header .phone:focus-visible, .comparison:has(.range:focus-visible) { outline-col
   letter-spacing: -.05em;
   line-height: 1.04;
 }
-.section-head > p, .field p:not(.eyebrow), .contact-grid > div > p:not(.eyebrow) { line-height: 1.65; }
-.contact { background: #e8ece2; }
-footer { display: block; min-height: 0; }
-.footer-inner { display: flex; align-items: center; gap: 2rem; padding-block: 2.4rem; }
-.footer-inner > span { margin-left: auto; color: #e2e9e7; font-size: 1rem; }
+
+.section-head > p, .field p:not(.eyebrow), .contact-grid > div > p:not(.eyebrow) {
+  line-height: 1.65;
+}
+
+.contact {
+  background: #e8ece2;
+}
+
+footer {
+  display: block;
+  min-height: 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-block: 2.4rem;
+}
+
+.footer-inner > span {
+  margin-left: auto;
+  color: #e2e9e7;
+  font-size: 1rem;
+}
 .footer-phone { color: #fff; font-weight: 650; text-decoration: underline; text-underline-offset: .3em; }
 @media (max-width: 680px) {
   .brand { gap: .3rem; }
