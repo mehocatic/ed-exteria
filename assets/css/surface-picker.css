@@ -29,4 +29,7 @@
 .wash .video-trigger[hidden] {
   display:none;
 }
-.wash-stage[aria-busy="true"]{cursor:progress}
+
+.wash-stage[aria-busy="true"] {
+  cursor:progress;
+}
