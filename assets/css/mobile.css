@@ -1,0 +1,32 @@
+@media (max-width: 680px) {
+  .wash-picker,
+  .gallery-filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .45rem;
+  }
+  .wash-picker button,
+  .gallery-filters button {
+    min-width: 0;
+    min-height: 44px;
+    padding: .55rem .35rem;
+    line-height: 1.2;
+    text-align: center;
+  }
+  .gallery-filters button[data-category="all"] { grid-column: 1 / -1; }
+  header .nav { gap: .45rem; }
+  header .nav .brand { flex-shrink: 0; }
+  header .nav .brand img { width: clamp(26px, 8vw, 35px); }
+  header .nav .brand strong { font-size: clamp(.99rem, 5.2vw, 1.3rem); }
+  header .nav .phone {
+    flex: 0 0 auto;
+    gap: .4rem;
+    padding: .48rem .59rem;
+    min-height: 42px;
+    font-size: clamp(.75rem, 3.55vw, .88rem);
+    line-height: 1.16;
+    white-space: nowrap;
+  }
+  header .nav .phone span { width: 15px; height: 15px; flex: 0 0 15px; }
+  header .nav .menu { flex: 0 0 40px; }
+}
