@@ -48,6 +48,16 @@
   width: .61rem;
   height: 2px;
 }
-.inquiry-choices .choice-mark::after { width: 2px; height: .61rem; }
-.inquiry-choices input:checked + .choice-mark { color: #fff; }
-.inquiry-choices input:checked + .choice-mark::after { opacity: 0; }
+
+.inquiry-choices .choice-mark::after {
+  width: 2px;
+  height: .61rem;
+}
+
+.inquiry-choices input:checked + .choice-mark {
+  color: #fff;
+}
+
+.inquiry-choices input:checked + .choice-mark::after {
+  opacity: 0;
+}

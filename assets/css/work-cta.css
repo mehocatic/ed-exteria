@@ -14,7 +14,12 @@
   text-decoration: none;
   transition: background .2s ease, color .2s ease, border-color .2s ease;
 }
-.wash .work-cta:hover { background: #253639; color: #fff; border-color: #253639; }
+
+.wash .work-cta:hover {
+  background: #253639;
+  color: #fff;
+  border-color: #253639;
+}
 .wash .work-cta:focus-visible { outline: 3px solid #315344; outline-offset: 3px; }
 .work-cta-icon {
   position: relative;

@@ -1,4 +1,7 @@
-.review-ratings { flex-wrap: wrap; overflow: visible; }
+.review-ratings {
+  flex-wrap: wrap;
+  overflow: visible;
+}
 @media (max-width: 760px) {
   .review-ratings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
   .review-ratings li {
