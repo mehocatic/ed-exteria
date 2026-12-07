@@ -1221,5 +1221,8 @@ footer {
   object-position: center top;
 }
 
-
-.contact-links { display:flex; flex-wrap:wrap; gap:.65rem 1.15rem; }
+.contact-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.65rem 1.15rem;
+}
