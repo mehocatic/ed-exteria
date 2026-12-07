@@ -752,11 +752,27 @@ header {
   letter-spacing: -.05em;
   font-weight: 780;
 }
-.brand strong span { margin-left: .2em; font-weight: 540; }
-header nav a, #mobile-nav a { color: #f6f7f3; }
-header nav a:hover, #mobile-nav a:hover { color: var(--lime); }
-.menu { border-color: #aab6b9; }
-.menu i { background: white; }
+
+.brand strong span {
+  margin-left: .2em;
+  font-weight: 540;
+}
+
+header nav a, #mobile-nav a {
+  color: #f6f7f3;
+}
+
+header nav a:hover, #mobile-nav a:hover {
+  color: var(--lime);
+}
+
+.menu {
+  border-color: #aab6b9;
+}
+
+.menu i {
+  background: white;
+}
 .btn, .menu, .viewer-nav button, .viewer-top .close, .tag, .expand { border-radius: 2px; }
 .btn { min-height: 46px; letter-spacing: .005em; font-weight: 670; }
 .phone, .phone:visited, .phone:hover { background: var(--lime); border-color: var(--lime); color: #172227; }
