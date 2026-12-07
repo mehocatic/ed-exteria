@@ -773,11 +773,32 @@ header nav a:hover, #mobile-nav a:hover {
 .menu i {
   background: white;
 }
-.btn, .menu, .viewer-nav button, .viewer-top .close, .tag, .expand { border-radius: 2px; }
-.btn { min-height: 46px; letter-spacing: .005em; font-weight: 670; }
-.phone, .phone:visited, .phone:hover { background: var(--lime); border-color: var(--lime); color: #172227; }
-.phone:hover { background: #eefaaa; }
-.hero .dark { color: #fff; background: transparent; border: 1px solid #b7c6c8; }
+
+.btn, .menu, .viewer-nav button, .viewer-top .close, .tag, .expand {
+  border-radius: 2px;
+}
+
+.btn {
+  min-height: 46px;
+  letter-spacing: .005em;
+  font-weight: 670;
+}
+
+.phone, .phone:visited, .phone:hover {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: #172227;
+}
+
+.phone:hover {
+  background: #eefaaa;
+}
+
+.hero .dark {
+  color: #fff;
+  background: transparent;
+  border: 1px solid #b7c6c8;
+}
 .hero .dark:hover { color: var(--night); background: #fff; }
 .hero .geo, .hero .intro, .hero figcaption { color: #e0e7e6; }
 .hero .geo span { color: #c0ceca; }
