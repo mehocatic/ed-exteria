@@ -1,6 +1,34 @@
 .reviews {
   display:block;
-}.review-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:1.6rem}.rating{background:#e6eddc;color:#18252a}.rating strong span{color:#405057}.rating-stars,.review-stars{color:#89650a;letter-spacing:.12em}.review-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.review-quote{display:flex;flex-direction:column;align-items:flex-start;margin:0;padding:clamp(1rem,2.4vw,2rem);border:1px solid #c6ceca;background:#fff}.review-quote blockquote{margin:.85rem 0 1.3rem;font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.5}.review-quote figcaption{margin-top:auto;font-weight:660}.review-ratings{display:flex;flex-wrap:wrap;gap:.65rem 1.4rem;list-style:none;margin:1.15rem 0 0;padding:0}.review-ratings li{display:flex;align-items:center;gap:.6rem;font-size:.9rem}
+}
+
+.review-head {
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:1.5rem;
+  margin-bottom:1.6rem;
+}
+
+.rating {
+  background:#e6eddc;
+  color:#18252a;
+}
+
+.rating strong span {
+  color:#405057;
+}
+
+.rating-stars,.review-stars {
+  color:#89650a;
+  letter-spacing:.12em;
+}
+
+.review-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1rem;
+}.review-quote{display:flex;flex-direction:column;align-items:flex-start;margin:0;padding:clamp(1rem,2.4vw,2rem);border:1px solid #c6ceca;background:#fff}.review-quote blockquote{margin:.85rem 0 1.3rem;font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.5}.review-quote figcaption{margin-top:auto;font-weight:660}.review-ratings{display:flex;flex-wrap:wrap;gap:.65rem 1.4rem;list-style:none;margin:1.15rem 0 0;padding:0}.review-ratings li{display:flex;align-items:center;gap:.6rem;font-size:.9rem}
 #kontakt{background:#18252a;color:#fff}.contact-grid:has(.inquiry){grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start}.contact-copy{padding-top:clamp(.25rem,2.5vw,2.4rem)}#kontakt .eyebrow,#kontakt .contact-copy>p:not(.eyebrow){color:#e5eee9}#kontakt h2 em{font:italic 1em Georgia,serif;color:#e0f67a}#kontakt .contact-links a,#kontakt .num{color:#fff}#kontakt .contact-links a:hover{color:#e0f67a}.contact-copy .num{display:inline-block}.inquiry{color:#18252a;grid-row:auto;gap:.8rem;background:#faf9f5;box-shadow:0 12px 35px #0b151942}.inquiry h3{font-size:clamp(1.6rem,3vw,2.5rem);letter-spacing:-.045em;margin:0 0 .2rem}.inquiry legend{font-size:1rem;margin-bottom:.4rem}.inquiry-choices label{border:1px solid #d5ddd6;border-radius:2px;padding:.56rem .63rem;cursor:pointer}.inquiry-choices label:has(:checked){background:#eaf1d9;border-color:#81916b}.inquiry-choices .other-choice{grid-column:1/-1}.inquiry-send{background:#e0f67a;color:#18252a;font-weight:780}.inquiry-send:hover{background:#eff8bc}.inquiry-send:focus-visible{outline-color:#18252a}#other-service:not([hidden]){display:grid;gap:.45rem}
 footer .footer-inner{border-top:1px solid #48555a;display:flex;flex-wrap:wrap;gap:1rem 1.5rem}footer .footer-inner>span{margin:0}footer nav{display:flex;gap:.55rem 1rem;flex-wrap:wrap}footer nav a{color:#e4ebe6;padding:.3rem 0}footer nav a:hover{color:#e0f67a}
 @media(max-width:740px){.review-head{align-items:flex-start;flex-direction:column}.review-grid,.contact-grid:has(.inquiry){grid-template-columns:1fr}.review-ratings li{font-size:.85rem}.inquiry{grid-column:1}.footer-inner nav{width:100%;margin-left:0}}
