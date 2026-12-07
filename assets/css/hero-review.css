@@ -1,0 +1,25 @@
+.ed-hero-review {
+  display:inline-flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:.44rem;
+  margin:.9rem 0 0;
+  font-size:.86rem;
+  color:#eff4e3;
+  text-decoration:none;
+}
+
+.ed-hero-review strong {
+  color:#e0f67a;
+  letter-spacing:.015em;
+}
+
+.ed-hero-review:hover {
+  color:#fff;
+  text-decoration:underline;
+  text-underline-offset:.22em;
+}
+
+.ed-hero-review:focus-visible {
+  outline-color:#e0f67a;
+}
