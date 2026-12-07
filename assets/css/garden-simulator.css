@@ -1,0 +1,7 @@
+.wash-stage[data-surface="lawn"] .lance-photo,.wash-stage[data-surface="hedge"] .lance-photo,
+.wash-stage[data-surface="lawn"] .water-fan,.wash-stage[data-surface="hedge"] .water-fan,
+.wash .garden-example[hidden],.wash .garden-tool[hidden]{display:none}
+.wash-tool .garden-tool{position:absolute;max-width:none;height:auto;filter:drop-shadow(1px 5px 4px #141c1680)}
+.wash-stage[data-surface="lawn"] .garden-tool{width:clamp(88px,21cqw,225px);transform:translate(-25%,-55%)}
+.wash-stage[data-surface="hedge"] .garden-tool{width:clamp(118px,29cqw,310px);transform:translate(-8%,-48%)}
+.wash .garden-example{margin-top:.95rem}
